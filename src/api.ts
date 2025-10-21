@@ -2,7 +2,7 @@ import axios from "axios";
 import type { Contact } from "./types";
 
 const API = axios.create({
-  baseURL: "http://localhost:4000/api/contacts",
+  baseURL: "https://dtzgp8hd0i.execute-api.us-west-2.amazonaws.com/prod/api/contacts/",
 });
 
 // Type-safe CRUD functions
